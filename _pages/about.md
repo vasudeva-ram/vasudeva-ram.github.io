@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Room 115, Kreeger Building | American University | Washington D.C. 20016
+subtitle: Office 5, Economics Building | CIDE | Mexico City 01210
 
 profile:
   align: center
